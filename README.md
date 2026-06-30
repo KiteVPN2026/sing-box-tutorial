@@ -59,7 +59,7 @@ If you want the blazing-fast performance and advanced routing capabilities of a 
 
 #### Experience It Now
 Skip the configuration hassle and enjoy secure, high-speed internet:
-- **Official Portal**: [KiteVPN](http://kitevip.vip)
+- **Official Portal**: [KiteVPN](https://kitevip.vip?f=github)
 - Start your free trial with a single click.
 
 ---
@@ -110,7 +110,7 @@ Skip the configuration hassle and enjoy secure, high-speed internet:
 
 #### 立即下载与体验
 省去繁琐配置，直接畅享安全无阻的网络：
-- **官方网站**：[KiteVPN](http://kitevip.vip)
+- **官方网站**：[KiteVPN](https://kitevip.vip?f=github)
 - 注册即可开启免费试用，体验云端极速。
 
 ---
@@ -161,5 +161,5 @@ Skip the configuration hassle and enjoy secure, high-speed internet:
 
 #### Начать использование
 Забудьте о сложностях настройки и наслаждайтесь свободным интернетом:
-- **Наш сайт**: [KiteVPN](http://kitevip.vip)
+- **Наш сайт**: [KiteVPN](https://kitevip.vip?f=github)
 - Зарегистрируйтесь и активируйте бесплатный тестовый период в один клик.
